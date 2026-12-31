@@ -1,0 +1,84 @@
+{
+  "target_rig": null,
+  "weapon_id": null,
+  "input_files": [],
+  "scope": {
+    "stances": [
+      "stand",
+      "crouch"
+    ],
+    "aims": [
+      "level",
+      "up",
+      "down"
+    ],
+    "actions": [
+      "hold",
+      "draw",
+      "reload",
+      "fire"
+    ],
+    "extra_cases": []
+  },
+  "baseline": {
+    "reference": null,
+    "body_source": null,
+    "team_routes": {},
+    "active_model": null,
+    "active_graphs": [],
+    "user_constraints": [],
+    "keep": [],
+    "regression_sources": []
+  },
+  "coordinates": {
+    "unit": null,
+    "forward": null,
+    "up": null,
+    "handedness": null,
+    "rotation_order": null,
+    "quaternion_order": null,
+    "matrix_convention": null,
+    "pitch_sign": null
+  },
+  "mapping": {
+    "bind_source": null,
+    "bind_target": null,
+    "joint_map": {},
+    "auxiliary_bones": [],
+    "unmapped": [],
+    "limb_lengths": {},
+    "skin_meshes": [],
+    "weapon_root": null,
+    "moving_parts": [],
+    "hand_roles": {},
+    "contact_surfaces": {}
+  },
+  "animation": {
+    "layer_order": [],
+    "hand_ik_space": null,
+    "enable_conditions": [],
+    "release_events": [],
+    "stance_branches": {},
+    "clock_sources": {},
+    "aim_policy_by_action": {},
+    "contact_phases": [],
+    "trigger_travel": null,
+    "recoil_and_release": null,
+    "holster_anchors": [],
+    "interruptions": [],
+    "specific_actions": []
+  },
+  "review": {
+    "reference_kind": null,
+    "scope_limits": [],
+    "actual_changes": [],
+    "untested_branches": [],
+    "remaining_issues": [],
+    "user_feedback": []
+  },
+  "delivery": {
+    "source_manifest": null,
+    "deployment_record": null,
+    "restore_plan": null
+  }
+}
