@@ -2,7 +2,7 @@
 
 把 CS2 第三人称武器动作适配到不同体型、手型和骨架的自定义角色。工作流覆盖初始映射、逐枪微调、骨骼与蒙皮对照、动作衔接和实机复查。
 
-仓库提供三份中文 Skill、武器记录模板和一个可选的 Python 检查工具。角色、游戏资源、动画编辑器与编译工具需要自行准备。请使用你有权使用的素材。
+所有武器共用一份中文 Skill。仓库还提供武器记录模板和一个可选的 Python 检查工具。角色、游戏资源、动画编辑器与编译工具需要自行准备。请使用你有权使用的素材。
 
 ## 从哪里开始
 
@@ -10,13 +10,13 @@
 | --- | --- |
 | 新角色、换骨架、其他武器或装备 | [第三人称动画主流程](cs2-thirdperson-animation/SKILL.md) |
 | AK-47 的食指回扣、弧形弹匣、拉机柄 | [AK-47 专项](cs2-thirdperson-animation/references/ak47.md) |
-| M4A1-S 握持、拍击、拆装消音器，或与 M4A4 对照 | [M4A1-S Skill](cs2-m4a1s-animation/SKILL.md) · [M4 系列专项](cs2-thirdperson-animation/references/m4-family.md) |
-| 沙鹰拔枪、双手包握和停火衔接 | [沙鹰 Skill](cs2-deagle-animation/SKILL.md) · [手枪与双持](cs2-thirdperson-animation/references/pistol-family.md) |
+| M4A1-S 握持、拍击、拆装消音器，或与 M4A4 对照 | [M4 系列专项](cs2-thirdperson-animation/references/m4-family.md) |
+| 沙鹰拔枪、双手包握和停火衔接 | [手枪与双持 · 沙漠之鹰](cs2-thirdperson-animation/references/pistol-family.md#沙漠之鹰沙鹰) |
 | 狙击枪、其他长枪、刀具或投掷物 | [长枪分类](cs2-thirdperson-animation/references/long-guns.md) · [刀具与道具](cs2-thirdperson-animation/references/equipment.md) |
 
 ## 给模型使用
 
-下载或克隆仓库，把 `cs2-thirdperson-animation` 整个目录放到工具读取 Skill 的位置。M4A1-S 和沙鹰的两个快捷入口可选，使用时将三个目录放在同一级。保留目录结构，方便打开相对链接。
+下载或克隆仓库，只需把 `cs2-thirdperson-animation` 整个目录放到工具读取 Skill 的位置，保留内部目录结构。使用时调用 `$cs2-thirdperson-animation` 并写明武器和动作。以前单独安装过沙鹰或 M4A1-S 快捷入口的用户，更新主目录后可移除旧入口。
 
 如果工具不支持 Skill，可以直接让模型读取主流程，再按任务读取相关专题。下面的示例说明了目标角色、武器、要保留的姿势和允许执行的范围。
 
