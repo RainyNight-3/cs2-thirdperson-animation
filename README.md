@@ -9,6 +9,7 @@
 | 需求 | 入口 |
 | --- | --- |
 | 查看角色骨架、武器分支和已编译的对局动画 | [AimCS 示例与下载](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/aimcs) |
+| 查看主菜单、购买、选队、登场与结算动画 | [菜单示例与下载](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/menu) |
 | 新角色、换骨架、其他武器或装备 | [第三人称动画主流程](cs2-thirdperson-animation/SKILL.md) |
 | 实时 AimCS、独立武器骨链、极限下瞄时肘腕异常 | [实时求解与轨迹](cs2-thirdperson-animation/references/aimcs.md) |
 | 双手切刀、翻转、抛接和道具跟随 | [刀具与道具](cs2-thirdperson-animation/references/equipment.md) |
@@ -20,7 +21,12 @@
 
 ## 查看示例
 
-想先看骨架结构，可以直接打开 [79 骨的层级与参考姿势](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/skeleton.json)，再按[武器动作索引](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/weapons.json)查找对应分支。示例包收录站蹲共用的对局主图、武器分支、动作片段和配套骨架。示例独立于 Skill，使用工作流无需安装示例。
+两个示例使用不同的角色骨架，按用途分别下载。索引和参考姿势可以直接在仓库中查看。使用 Skill 无需下载动画包。
+
+| 示例 | 角色骨架 | 动作索引 | 下载 |
+| --- | --- | --- | --- |
+| [对局 AimCS](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/aimcs) | [79 骨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/skeleton.json) | [65 个武器与装备分支](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/weapons.json) | [对局 ZIP · 915 个片段](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/aimcs/animations.zip) |
+| [菜单与结算](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/menu) | [61 骨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/skeleton.json) | [片段、帧数、时长与副轨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/clips.json) | [菜单 ZIP · 523 个片段](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/menu/menu-animations.zip) |
 
 ## 给模型使用
 

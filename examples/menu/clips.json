@@ -1,0 +1,4433 @@
+{
+  "root": "animation/manuka_a15/graphs/ui/uimodel.vnmgraph_c",
+  "graphs": [
+    "animation/manuka_a15/graphs/ui/uimodel.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_ava.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_crasswater.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_darryl.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_doctor.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_goggles.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_mae.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_muhlik.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_ricksaw.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_rouchard.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_vypa.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__celebrate_wet_sox.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_ava.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_crasswater.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_darryl.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_doctor.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_goggles.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_mae.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_muhlik.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_ricksaw.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_rouchard.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_vypa.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_celebration__defeat_wet_sox.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_idles.vnmgraph_c",
+    "animation/manuka_a15/graphs/ui/uimodel_walkup.vnmgraph_c"
+  ],
+  "clips": [
+    {
+      "path": "animation/manuka_a15/ui_anims/additive_anims/t/t_idle_layer01.vnmclip_c",
+      "category": "additive_anims",
+      "frames": 215,
+      "seconds": 7.1332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_armor_helmet.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_c4.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_decoy.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/decoy.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_defuser.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_flash.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/flashbang.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_hegrenade.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/hegrenade.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_incendiary.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/incendiary.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_knife.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_molotov.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_push.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/shared/sh_buymenu_smoke.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/smokegrenade.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_ak_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_aug.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_awp_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_bizon_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_cz75.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/cz75a.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_deagle_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_elite.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_famas.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_fiveseven.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/fiveseven.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_g3sg1_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_galilar_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_glock18_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/glock18.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_hkp2000.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/hkp2000.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_m249_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_m4a1.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_m4a4.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_mac10_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mac10.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_mag7_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_mp5sd_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp5sd.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_mp7_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_mp9_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_negev_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_nova_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_p250_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/p250.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_p90_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_revolver_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_sawedoff_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_scar20.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_sg556_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/sg556.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_ssg08_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_taser.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/taser.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_tec9_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/tec9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_ump45_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_usp_silencer.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/buy_menu/t/t_buymenu_xm1014_02.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 148,
+      "seconds": 4.9,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 187,
+      "seconds": 6.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 145,
+      "seconds": 4.7999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 197,
+      "seconds": 6.5333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_idle05.vnmclip_c",
+      "category": "end_round",
+      "frames": 329,
+      "seconds": 10.9332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_crasswater_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 289,
+      "seconds": 9.599899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 241,
+      "seconds": 8.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 254,
+      "seconds": 8.4333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 420,
+      "seconds": 13.966599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 330,
+      "seconds": 10.966599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle05.vnmclip_c",
+      "category": "end_round",
+      "frames": 379,
+      "seconds": 12.599899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_idle06.vnmclip_c",
+      "category": "end_round",
+      "frames": 223,
+      "seconds": 7.3999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_darryl_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 282,
+      "seconds": 9.3667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 247,
+      "seconds": 8.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 98,
+      "seconds": 3.2333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 327,
+      "seconds": 10.8666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 369,
+      "seconds": 12.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_idle05.vnmclip_c",
+      "category": "end_round",
+      "frames": 339,
+      "seconds": 11.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_doctor_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 396,
+      "seconds": 13.166599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_muhlik_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 293,
+      "seconds": 9.7332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_muhlik_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 141,
+      "seconds": 4.6666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_muhlik_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 441,
+      "seconds": 14.666599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_muhlik_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 163,
+      "seconds": 5.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_muhlik_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 314,
+      "seconds": 10.4333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_vypa_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 216,
+      "seconds": 7.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_vypa_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 223,
+      "seconds": 7.3999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_vypa_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 209,
+      "seconds": 6.9332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_vypa_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 133,
+      "seconds": 4.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/celebrate/t/celebrate_vypa_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 399,
+      "seconds": 13.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_crasswater_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 563,
+      "seconds": 18.7332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_crasswater_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 378,
+      "seconds": 12.5667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_crasswater_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 308,
+      "seconds": 10.2333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_darryl_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 294,
+      "seconds": 9.7666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_darryl_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 552,
+      "seconds": 18.3666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_darryl_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 277,
+      "seconds": 9.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_doctor_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 306,
+      "seconds": 10.166599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_doctor_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 318,
+      "seconds": 10.5667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_doctor_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 226,
+      "seconds": 7.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_muhlik_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 376,
+      "seconds": 12.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_muhlik_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 313,
+      "seconds": 10.399899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_muhlik_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 258,
+      "seconds": 8.5666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_vypa_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 249,
+      "seconds": 8.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_vypa_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 504,
+      "seconds": 16.7666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/end_round/defeat/t/defeat_vypa_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 187,
+      "seconds": 6.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_ak.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_awp.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_galil.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_knife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_pushknife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v2_tec9.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/tec9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_ak.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_elites.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 618,
+      "seconds": 20.566599,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_knife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_pushknife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 618,
+      "seconds": 20.566599,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_sg553.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/sg556.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/intro_anims/t/t_intro_v3_ump.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_lookataround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_spray.vnmclip_c",
+      "category": "main_menu",
+      "frames": 177,
+      "seconds": 5.8666,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_bizon_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_bobble.vnmclip_c",
+      "category": "main_menu",
+      "frames": 329,
+      "seconds": 10.9332,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_catch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 299,
+      "seconds": 9.9332,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 409,
+      "seconds": 13.599899,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 295,
+      "seconds": 9.8,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 197,
+      "seconds": 6.5333,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_c4_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 223,
+      "seconds": 7.3999,
+      "secondary": [
+        "animation/skeletons/weapons/c4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_aimguns.vnmclip_c",
+      "category": "main_menu",
+      "frames": 250,
+      "seconds": 8.3,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_bellyrub.vnmclip_c",
+      "category": "main_menu",
+      "frames": 139,
+      "seconds": 4.6,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_headtilt.vnmclip_c",
+      "category": "main_menu",
+      "frames": 105,
+      "seconds": 3.4666,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 733,
+      "seconds": 24.4,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_lookatgun01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 134,
+      "seconds": 4.4333,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_lookatgun02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 233,
+      "seconds": 7.7332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_lookatgun03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 233,
+      "seconds": 7.7332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_elite_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 251,
+      "seconds": 8.3332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 304,
+      "seconds": 10.099899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_lookat.vnmclip_c",
+      "category": "main_menu",
+      "frames": 353,
+      "seconds": 11.7332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_toss01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 410,
+      "seconds": 13.6332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_toss02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 356,
+      "seconds": 11.8332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 491,
+      "seconds": 16.3333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_frag_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 152,
+      "seconds": 5.0333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_bladewipe.vnmclip_c",
+      "category": "main_menu",
+      "frames": 194,
+      "seconds": 6.4333,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_fancymoves.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_flip_frontandback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 166,
+      "seconds": 5.5,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_flipandslice.vnmclip_c",
+      "category": "main_menu",
+      "frames": 185,
+      "seconds": 6.1332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_headtilt.vnmclip_c",
+      "category": "main_menu",
+      "frames": 167,
+      "seconds": 5.5332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 382,
+      "seconds": 12.7,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_slicedice01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 202,
+      "seconds": 6.7,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_slicedice02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 157,
+      "seconds": 5.1999,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_threaten.vnmclip_c",
+      "category": "main_menu",
+      "frames": 221,
+      "seconds": 7.3332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_walkup02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 224,
+      "seconds": 7.4333,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_knife_weightshift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 153,
+      "seconds": 5.0666,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_hoist.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 236,
+      "seconds": 7.8332,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_lookaround01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 308,
+      "seconds": 10.2333,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 308,
+      "seconds": 10.2333,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 453,
+      "seconds": 15.0667,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_lookatgun01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 209,
+      "seconds": 6.9332,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_lookleft.vnmclip_c",
+      "category": "main_menu",
+      "frames": 175,
+      "seconds": 5.7999,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_m249_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 303,
+      "seconds": 10.0666,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 304,
+      "seconds": 10.099899,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_lookat.vnmclip_c",
+      "category": "main_menu",
+      "frames": 353,
+      "seconds": 11.7332,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_toss01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 410,
+      "seconds": 13.6332,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_toss02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 356,
+      "seconds": 11.8332,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 491,
+      "seconds": 16.3333,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_molotov_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 152,
+      "seconds": 5.0333,
+      "secondary": [
+        "animation/skeletons/weapons/molotov.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_lookataround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_spray.vnmclip_c",
+      "category": "main_menu",
+      "frames": 177,
+      "seconds": 5.8666,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp7_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_hoist.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 236,
+      "seconds": 7.8332,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_lookaround01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 308,
+      "seconds": 10.2333,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 308,
+      "seconds": 10.2333,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 453,
+      "seconds": 15.0667,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_lookatgun01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 209,
+      "seconds": 6.9332,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_lookleft.vnmclip_c",
+      "category": "main_menu",
+      "frames": 175,
+      "seconds": 5.7999,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 303,
+      "seconds": 10.0666,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_lookataround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_spray.vnmclip_c",
+      "category": "main_menu",
+      "frames": 177,
+      "seconds": 5.8666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_p90_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_buttscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_headscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 244,
+      "seconds": 8.0999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_lookat_pistol.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_lookat_pistol02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_slidepull.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pistol_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_aimknife.vnmclip_c",
+      "category": "main_menu",
+      "frames": 250,
+      "seconds": 8.3,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_headtilt.vnmclip_c",
+      "category": "main_menu",
+      "frames": 105,
+      "seconds": 3.4666,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 733,
+      "seconds": 24.4,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 134,
+      "seconds": 4.4333,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 233,
+      "seconds": 7.7332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_lookat03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 233,
+      "seconds": 7.7332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_pushknife_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 251,
+      "seconds": 8.3332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_buttscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_headscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 244,
+      "seconds": 8.0999,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_lookat_pistol.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_lookat_pistol02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_revolver_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 215,
+      "seconds": 7.1332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_idle_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 215,
+      "seconds": 7.1332,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_idle_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 215,
+      "seconds": 7.1332,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookaround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookaround_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookaround_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 255,
+      "seconds": 8.466599,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 227,
+      "seconds": 7.5332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 146,
+      "seconds": 4.8333,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback02_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 146,
+      "seconds": 4.8333,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback02_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 146,
+      "seconds": 4.8333,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 227,
+      "seconds": 7.5332,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookback_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 227,
+      "seconds": 7.5332,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookbatgun_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 255,
+      "seconds": 8.466599,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_lookbatgun_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 255,
+      "seconds": 8.466599,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 254,
+      "seconds": 8.4333,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_walkup_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 254,
+      "seconds": 8.4333,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_walkup_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 254,
+      "seconds": 8.4333,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_weightshift_awp_galil.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_rifle02_weightshift_g3sg.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_bellyscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 185,
+      "seconds": 6.1332,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_headcock.vnmclip_c",
+      "category": "main_menu",
+      "frames": 148,
+      "seconds": 4.9,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_headgrab.vnmclip_c",
+      "category": "main_menu",
+      "frames": 245,
+      "seconds": 8.1332,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 542,
+      "seconds": 18.0333,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_lookback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 249,
+      "seconds": 8.2666,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 163,
+      "seconds": 5.4,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_shotgun_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 268,
+      "seconds": 8.899899,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_lookataround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.533199,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_spray.vnmclip_c",
+      "category": "main_menu",
+      "frames": 177,
+      "seconds": 5.8666,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_ump45_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_bellyscratch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 183,
+      "seconds": 6.0666,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_headcock.vnmclip_c",
+      "category": "main_menu",
+      "frames": 148,
+      "seconds": 4.9,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_headgrab.vnmclip_c",
+      "category": "main_menu",
+      "frames": 245,
+      "seconds": 8.1332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 542,
+      "seconds": 18.0333,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_lookback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 249,
+      "seconds": 8.2666,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 163,
+      "seconds": 5.4,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 341,
+      "seconds": 11.3332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_xm1014_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 268,
+      "seconds": 8.899899,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_3shot_a.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_3shot_b.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_3shot_c.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_4shot_a.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_4shot_b.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_4shot_c.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_4shot_d.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_a.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_b.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_c.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_d.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_e.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_awp_ace_gun.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_blast01.vnmclip_c",
+      "category": "mvp",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_blast02.vnmclip_c",
+      "category": "mvp",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_blast03.vnmclip_c",
+      "category": "mvp",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_blast_single.vnmclip_c",
+      "category": "mvp",
+      "frames": 329,
+      "seconds": 10.9332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_defusal_ver1.vnmclip_c",
+      "category": "mvp",
+      "frames": 400,
+      "seconds": 13.2999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_defusal_ver2.vnmclip_c",
+      "category": "mvp",
+      "frames": 195,
+      "seconds": 6.4666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_bomb_plant.vnmclip_c",
+      "category": "mvp",
+      "frames": 211,
+      "seconds": 7.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_celebrate01.vnmclip_c",
+      "category": "mvp",
+      "frames": 362,
+      "seconds": 12.033199,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_celebrate02.vnmclip_c",
+      "category": "mvp",
+      "frames": 333,
+      "seconds": 11.0666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_celebrate03.vnmclip_c",
+      "category": "mvp",
+      "frames": 583,
+      "seconds": 19.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_celebrate04.vnmclip_c",
+      "category": "mvp",
+      "frames": 110,
+      "seconds": 3.6332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_fire.vnmclip_c",
+      "category": "mvp",
+      "frames": 189,
+      "seconds": 6.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_pistol3shot.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/mvp/banner_pistol4shot.vnmclip_c",
+      "category": "mvp",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/shared/ui_turn_90_left.vnmclip_c",
+      "category": "shared",
+      "frames": 27,
+      "seconds": 0.8667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/shared/ui_turn_90_right.vnmclip_c",
+      "category": "shared",
+      "frames": 27,
+      "seconds": 0.8667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/shared/ui_turn_left_180.vnmclip_c",
+      "category": "shared",
+      "frames": 27,
+      "seconds": 0.8667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/shared/ui_turn_right_180.vnmclip_c",
+      "category": "shared",
+      "frames": 27,
+      "seconds": 0.8667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_ak47.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_awp.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_deagle.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_knife.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_t.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_pushknife.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/team_select/t/t_sel_generic_xm1014.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/wingman/t/t_wingman_ak47.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/wingman/t/t_wingman_ak47_ver2.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/wingman/t/t_wingman_awp.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/wingman/t/t_wingman_awp_ver2.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_ak.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ak47.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_aug.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_awp.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_bizon.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/bizon.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_cz75.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/cz75a.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_deagle.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_elite.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_famas.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_fiveseven.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/fiveseven.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_g3sg1.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/g3sg1.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_galilar.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/galil.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_glock18.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/glock18.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_hkp2000.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/hkp2000.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_m249_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_m4a1.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_mac10.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mac10.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_mag7_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_mp5sd.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp5sd.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_mp7.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_mp9.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_negev_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_nova_03.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_p250.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/p250.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_p90.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_sawedoff.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/sawedoff.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_scar20.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_sg556.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/sg556.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_ssg08.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_taser.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/taser.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_tec9.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/tec9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_ump45.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/buy_menu/ct/ct_buymenu_usp_silencer.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ava_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 362,
+      "seconds": 12.033199,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ava_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 333,
+      "seconds": 11.0666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ava_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 583,
+      "seconds": 19.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ava_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 110,
+      "seconds": 3.6332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ava_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 419,
+      "seconds": 13.9332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 238,
+      "seconds": 7.8999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 185,
+      "seconds": 6.1332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 197,
+      "seconds": 6.5333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_idle05.vnmclip_c",
+      "category": "end_round",
+      "frames": 125,
+      "seconds": 4.1332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_goggles_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 178,
+      "seconds": 5.8999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_mae_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 351,
+      "seconds": 11.666599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_mae_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 397,
+      "seconds": 13.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_mae_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 316,
+      "seconds": 10.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_mae_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 379,
+      "seconds": 12.599899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_mae_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 199,
+      "seconds": 6.6,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ricksaw_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ricksaw_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 273,
+      "seconds": 9.0667,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ricksaw_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 160,
+      "seconds": 5.2999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ricksaw_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 115,
+      "seconds": 3.8,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_ricksaw_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 320,
+      "seconds": 10.6332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_rouchard_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 187,
+      "seconds": 6.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_rouchard_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 228,
+      "seconds": 7.5666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_rouchard_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 202,
+      "seconds": 6.7,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_rouchard_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 199,
+      "seconds": 6.6,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_rouchard_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 112,
+      "seconds": 3.6999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_wet_sox_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 185,
+      "seconds": 6.1332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_wet_sox_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 186,
+      "seconds": 6.1666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_wet_sox_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 202,
+      "seconds": 6.7,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/celebrate/ct/celebrate_wet_sox_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 271,
+      "seconds": 9.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ava_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 673,
+      "seconds": 22.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ava_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 496,
+      "seconds": 16.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ava_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_goggles_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 181,
+      "seconds": 6.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_goggles_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 371,
+      "seconds": 12.3332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_goggles_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 161,
+      "seconds": 5.3332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_mae_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 200,
+      "seconds": 6.6333,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_mae_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 281,
+      "seconds": 9.3332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_mae_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 423,
+      "seconds": 14.0666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_mae_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 159,
+      "seconds": 5.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ricksaw_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 643,
+      "seconds": 21.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ricksaw_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 699,
+      "seconds": 23.2666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_ricksaw_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 116,
+      "seconds": 3.8332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_rouchard_idle01.vnmclip_c",
+      "category": "end_round",
+      "frames": 277,
+      "seconds": 9.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_rouchard_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 397,
+      "seconds": 13.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_rouchard_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 229,
+      "seconds": 7.6,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_wet_sox_idle02.vnmclip_c",
+      "category": "end_round",
+      "frames": 569,
+      "seconds": 18.933199,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_wet_sox_idle03.vnmclip_c",
+      "category": "end_round",
+      "frames": 212,
+      "seconds": 7.0332,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_wet_sox_idle04.vnmclip_c",
+      "category": "end_round",
+      "frames": 558,
+      "seconds": 18.566599,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/end_round/defeat/ct/defeat_wet_sox_start.vnmclip_c",
+      "category": "end_round",
+      "frames": 241,
+      "seconds": 8.0,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_awp.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_deagle.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_knife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_m4a1.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_mp9.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v2_pushknife.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 331,
+      "seconds": 11.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v3_aug.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 324,
+      "seconds": 10.7666,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v3_deagle.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 324,
+      "seconds": 10.7666,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v3_famas.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 324,
+      "seconds": 10.7666,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v3_m4a1s.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 324,
+      "seconds": 10.7666,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/intro_anims/ct/ct_intro_v3_p90.vnmclip_c",
+      "category": "intro_anims",
+      "frames": 324,
+      "seconds": 10.7666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 585,
+      "seconds": 19.4667,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 269,
+      "seconds": 8.9332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 296,
+      "seconds": 9.8332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_lookat03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 288,
+      "seconds": 9.5667,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_raise.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 365,
+      "seconds": 12.1333,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_elite_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 504,
+      "seconds": 16.7666,
+      "secondary": [
+        "animation/skeletons/weapons/elite.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 189,
+      "seconds": 6.2666,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_lookatwatch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_lookbehind01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 136,
+      "seconds": 4.5,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_lookbehind02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_famas_weightshift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": [
+        "animation/skeletons/weapons/famas.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 166,
+      "seconds": 5.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 397,
+      "seconds": 13.2,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_toss01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 379,
+      "seconds": 12.599899,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_toss02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 384,
+      "seconds": 12.7666,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_touch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 316,
+      "seconds": 10.5,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_frag01_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 595,
+      "seconds": 19.7999,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_backflip.vnmclip_c",
+      "category": "main_menu",
+      "frames": 320,
+      "seconds": 10.6332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_flip01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 360,
+      "seconds": 11.966599,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_headtilt.vnmclip_c",
+      "category": "main_menu",
+      "frames": 120,
+      "seconds": 3.9666,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 316,
+      "seconds": 10.5,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 295,
+      "seconds": 9.8,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 225,
+      "seconds": 7.4666,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 161,
+      "seconds": 5.3332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_slicedice01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 203,
+      "seconds": 6.7332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_slicedice02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 250,
+      "seconds": 8.3,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 271,
+      "seconds": 9.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_knife_walkup02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 226,
+      "seconds": 7.5,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 379,
+      "seconds": 12.599899,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_lift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 241,
+      "seconds": 8.0,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_lift02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 327,
+      "seconds": 10.8666,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 131,
+      "seconds": 4.3332,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 240,
+      "seconds": 7.9666,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_lookback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 157,
+      "seconds": 5.1999,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 202,
+      "seconds": 6.7,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_m249_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 330,
+      "seconds": 10.966599,
+      "secondary": [
+        "animation/skeletons/weapons/m249.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 189,
+      "seconds": 6.2666,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_lookatwatch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_lookbehind01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 136,
+      "seconds": 4.5,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_lookbehind02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mag7_weightshift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": [
+        "animation/skeletons/weapons/mag7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp5sd_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/mp5sd.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 793,
+      "seconds": 26.4,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 220,
+      "seconds": 7.2999,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_lookbehindscreenl.vnmclip_c",
+      "category": "main_menu",
+      "frames": 204,
+      "seconds": 6.7666,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_lookscreenlshakehand.vnmclip_c",
+      "category": "main_menu",
+      "frames": 151,
+      "seconds": 5.0,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_scanscreenl.vnmclip_c",
+      "category": "main_menu",
+      "frames": 124,
+      "seconds": 4.1,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 306,
+      "seconds": 10.166599,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp7_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 114,
+      "seconds": 3.7666,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_mp9_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 379,
+      "seconds": 12.599899,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_lift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 241,
+      "seconds": 8.0,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_lift02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 327,
+      "seconds": 10.8666,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 131,
+      "seconds": 4.3332,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 240,
+      "seconds": 7.9666,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_lookback.vnmclip_c",
+      "category": "main_menu",
+      "frames": 157,
+      "seconds": 5.1999,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 202,
+      "seconds": 6.7,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_negev_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 330,
+      "seconds": 10.966599,
+      "secondary": [
+        "animation/skeletons/weapons/negev.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_gunlift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 369,
+      "seconds": 12.2666,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 392,
+      "seconds": 13.033199,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 104,
+      "seconds": 3.4332,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_lookbehind.vnmclip_c",
+      "category": "main_menu",
+      "frames": 176,
+      "seconds": 5.8332,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 86,
+      "seconds": 2.8332,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 312,
+      "seconds": 10.3667,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_nova_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 121,
+      "seconds": 4.0,
+      "secondary": [
+        "animation/skeletons/weapons/nova.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 189,
+      "seconds": 6.2666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_lookatwatch.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_lookbehind01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 136,
+      "seconds": 4.5,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_lookbehind02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_p90_weightshift01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": [
+        "animation/skeletons/weapons/p90.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 793,
+      "seconds": 26.4,
+      "secondary": []
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 220,
+      "seconds": 7.2999,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_lookbehindscreenl.vnmclip_c",
+      "category": "main_menu",
+      "frames": 204,
+      "seconds": 6.7666,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_lookscreenlshakehand.vnmclip_c",
+      "category": "main_menu",
+      "frames": 151,
+      "seconds": 5.0,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_scanscreenl.vnmclip_c",
+      "category": "main_menu",
+      "frames": 124,
+      "seconds": 4.1,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 306,
+      "seconds": 10.166599,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pistol01_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 114,
+      "seconds": 3.7666,
+      "secondary": [
+        "animation/skeletons/weapons/usp_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 585,
+      "seconds": 19.4667,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 269,
+      "seconds": 8.9332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_lookat02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 296,
+      "seconds": 9.8332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_lookat03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 288,
+      "seconds": 9.5667,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_raise.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 365,
+      "seconds": 12.1333,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_pushknife_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 504,
+      "seconds": 16.7666,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_awp_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 552,
+      "seconds": 18.3666,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_awp_lookat.vnmclip_c",
+      "category": "main_menu",
+      "frames": 107,
+      "seconds": 3.5332,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_awp_shouldershrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_awp_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 286,
+      "seconds": 9.5,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_awp_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 307,
+      "seconds": 10.2,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_idle_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 189,
+      "seconds": 6.2666,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_idle_handrepo_m4.vnmclip_c",
+      "category": "main_menu",
+      "frames": 552,
+      "seconds": 18.3666,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_lookat_handrepo_m4.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_lookatwatch_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 191,
+      "seconds": 6.3332,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_lookbehind01_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 136,
+      "seconds": 4.5,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_lookbehind02_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_scar_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 552,
+      "seconds": 18.3666,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_scar_lookat.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_scar_shouldershrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_scar_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 286,
+      "seconds": 9.5,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_scar_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 307,
+      "seconds": 10.2,
+      "secondary": [
+        "animation/skeletons/weapons/scar20.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_shouldershrug_handrepo_m4.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_ssg08_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 552,
+      "seconds": 18.3666,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_ssg08_lookat.vnmclip_c",
+      "category": "main_menu",
+      "frames": 156,
+      "seconds": 5.1666,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_ssg08_shouldershrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 305,
+      "seconds": 10.1332,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_ssg08_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 286,
+      "seconds": 9.5,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_ssg08_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 307,
+      "seconds": 10.2,
+      "secondary": [
+        "animation/skeletons/weapons/ssg08.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_walkup_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_walkup_handrepo_m4.vnmclip_c",
+      "category": "main_menu",
+      "frames": 286,
+      "seconds": 9.5,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_weightshift01_handrepo_aug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 147,
+      "seconds": 4.8666,
+      "secondary": [
+        "animation/skeletons/weapons/aug.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_rifle_weightshift_handrepo_m4.vnmclip_c",
+      "category": "main_menu",
+      "frames": 307,
+      "seconds": 10.2,
+      "secondary": [
+        "animation/skeletons/weapons/m4a4.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/main_menu/ct/ct_main_menu_ump45_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 274,
+      "seconds": 9.0999,
+      "secondary": [
+        "animation/skeletons/weapons/ump45.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_sel_generic_awp.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_sel_generic_deagle.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/deagle.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_sel_generic_knife.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/knife_default_ct.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_sel_generic_m4a1.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_sel_generic_mp7.vnmclip_c",
+      "category": "team_select",
+      "frames": 301,
+      "seconds": 10.0,
+      "secondary": [
+        "animation/skeletons/weapons/mp7.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/team_select/ct/ct_team_sel_pushknife.vnmclip_c",
+      "category": "team_select",
+      "frames": 585,
+      "seconds": 19.4667,
+      "secondary": [
+        "animation/skeletons/weapons/knife_push.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/wingman/ct/ct_wingman_awp.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": [
+        "animation/skeletons/weapons/awp.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a5/ui_anims/wingman/ct/ct_wingman_m4a1.vnmclip_c",
+      "category": "wingman",
+      "frames": 196,
+      "seconds": 6.5,
+      "secondary": [
+        "animation/skeletons/weapons/m4a1_silencer.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/buy_menu/ct/ct_buymenu_revolver.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/buy_menu/ct/ct_buymenu_xm1014.vnmclip_c",
+      "category": "buy_menu",
+      "frames": 2,
+      "seconds": 0.0332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 793,
+      "seconds": 26.4,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 220,
+      "seconds": 7.2999,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_lookbehindscreen.vnmclip_c",
+      "category": "main_menu",
+      "frames": 204,
+      "seconds": 6.7666,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_lookscreenlshakehand.vnmclip_c",
+      "category": "main_menu",
+      "frames": 151,
+      "seconds": 5.0,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_scanscreen.vnmclip_c",
+      "category": "main_menu",
+      "frames": 124,
+      "seconds": 4.1,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 306,
+      "seconds": 10.166599,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_revolver_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 114,
+      "seconds": 3.7666,
+      "secondary": [
+        "animation/skeletons/weapons/revolver.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_gunlift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 369,
+      "seconds": 12.2666,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 392,
+      "seconds": 13.033199,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_lookat01.vnmclip_c",
+      "category": "main_menu",
+      "frames": 104,
+      "seconds": 3.4332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_lookbehind.vnmclip_c",
+      "category": "main_menu",
+      "frames": 176,
+      "seconds": 5.8332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_shrug.vnmclip_c",
+      "category": "main_menu",
+      "frames": 86,
+      "seconds": 2.8332,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 312,
+      "seconds": 10.3667,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a6/ui_anims/main_menu/ct/ct_main_menu_xm1014_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 121,
+      "seconds": 4.0,
+      "secondary": [
+        "animation/skeletons/weapons/xm1014.vnmskel_c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,991 @@
+{
+  "resource": "animation/manuka_a5/body.vnmskel_c",
+  "components": [
+    "tx",
+    "ty",
+    "tz",
+    "scale",
+    "qx",
+    "qy",
+    "qz",
+    "qw"
+  ],
+  "bones": [
+    {
+      "index": 0,
+      "name": "src_root_motion",
+      "parent": -1,
+      "parent_name": null,
+      "reference_pose_local": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 1,
+      "name": "src_pelvis",
+      "parent": 0,
+      "parent_name": "src_root_motion",
+      "reference_pose_local": [
+        1.957367,
+        0.0,
+        47.816441,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "index": 2,
+      "name": "src_spine_0",
+      "parent": 1,
+      "parent_name": "src_pelvis",
+      "reference_pose_local": [
+        0.0,
+        2.32708,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "index": 3,
+      "name": "src_spine_3",
+      "parent": 2,
+      "parent_name": "src_spine_0",
+      "reference_pose_local": [
+        0.0,
+        4.743774,
+        0.0,
+        1.0,
+        0.135236,
+        0.0,
+        0.0,
+        -0.990813
+      ]
+    },
+    {
+      "index": 4,
+      "name": "src_neck_0",
+      "parent": 3,
+      "parent_name": "src_spine_3",
+      "reference_pose_local": [
+        0.0,
+        9.220661,
+        0.655697,
+        1.0,
+        -0.157645,
+        -0.0,
+        0.0,
+        -0.987496
+      ]
+    },
+    {
+      "index": 5,
+      "name": "src_head_0",
+      "parent": 4,
+      "parent_name": "src_neck_0",
+      "reference_pose_local": [
+        0.0,
+        2.744049,
+        0.0,
+        1.0,
+        0.022651,
+        0.0,
+        0.0,
+        -0.999744
+      ]
+    },
+    {
+      "index": 6,
+      "name": "src_clavicle_L",
+      "parent": 3,
+      "parent_name": "src_spine_3",
+      "reference_pose_local": [
+        2.385366,
+        7.722698,
+        -0.262756,
+        1.0,
+        -0.427788,
+        -0.427788,
+        -0.563025,
+        0.563025
+      ]
+    },
+    {
+      "index": 7,
+      "name": "src_arm_upper_L",
+      "parent": 6,
+      "parent_name": "src_clavicle_L",
+      "reference_pose_local": [
+        0.0,
+        2.2437,
+        0.0,
+        1.0,
+        1e-06,
+        1e-06,
+        0.009715,
+        0.999953
+      ]
+    },
+    {
+      "index": 8,
+      "name": "src_arm_lower_L",
+      "parent": 7,
+      "parent_name": "src_arm_upper_L",
+      "reference_pose_local": [
+        0.0,
+        10.903131,
+        0.0,
+        1.0,
+        -0.000351,
+        -0.000336,
+        -0.031015,
+        0.999519
+      ]
+    },
+    {
+      "index": 9,
+      "name": "src_hand_L",
+      "parent": 8,
+      "parent_name": "src_arm_lower_L",
+      "reference_pose_local": [
+        0.0,
+        11.19241,
+        0.0,
+        1.0,
+        0.000347,
+        0.000339,
+        0.021304,
+        0.999773
+      ]
+    },
+    {
+      "index": 10,
+      "name": "src_finger_thumb_0_L",
+      "parent": 9,
+      "parent_name": "src_hand_L",
+      "reference_pose_local": [
+        0.966306,
+        1.061127,
+        -0.453144,
+        1.0,
+        0.350936,
+        0.923808,
+        -0.11096,
+        0.105409
+      ]
+    },
+    {
+      "index": 11,
+      "name": "src_finger_thumb_1_L",
+      "parent": 10,
+      "parent_name": "src_finger_thumb_0_L",
+      "reference_pose_local": [
+        0.0,
+        1.339336,
+        0.0,
+        1.0,
+        0.043905,
+        -0.037163,
+        0.142704,
+        -0.988093
+      ]
+    },
+    {
+      "index": 12,
+      "name": "src_finger_thumb_2_L",
+      "parent": 11,
+      "parent_name": "src_finger_thumb_1_L",
+      "reference_pose_local": [
+        0.0,
+        1.073149,
+        0.0,
+        1.0,
+        0.012896,
+        0.000961,
+        -0.002771,
+        -0.999913
+      ]
+    },
+    {
+      "index": 13,
+      "name": "src_finger_index_0_L",
+      "parent": 9,
+      "parent_name": "src_hand_L",
+      "reference_pose_local": [
+        1.11002,
+        3.65461,
+        0.10812,
+        1.0,
+        -0.047731,
+        0.0337,
+        0.013277,
+        0.998203
+      ]
+    },
+    {
+      "index": 14,
+      "name": "src_finger_index_1_L",
+      "parent": 13,
+      "parent_name": "src_finger_index_0_L",
+      "reference_pose_local": [
+        0.0,
+        1.339121,
+        0.0,
+        1.0,
+        0.012623,
+        0.012534,
+        0.004795,
+        0.99983
+      ]
+    },
+    {
+      "index": 15,
+      "name": "src_finger_index_2_L",
+      "parent": 14,
+      "parent_name": "src_finger_index_1_L",
+      "reference_pose_local": [
+        0.0,
+        0.889097,
+        0.0,
+        1.0,
+        0.024804,
+        0.0236,
+        -0.002198,
+        0.999411
+      ]
+    },
+    {
+      "index": 16,
+      "name": "src_finger_middle_0_L",
+      "parent": 9,
+      "parent_name": "src_hand_L",
+      "reference_pose_local": [
+        0.387603,
+        3.642042,
+        0.28857,
+        1.0,
+        -0.054032,
+        -0.054032,
+        -0.005898,
+        0.997059
+      ]
+    },
+    {
+      "index": 17,
+      "name": "src_finger_middle_1_L",
+      "parent": 16,
+      "parent_name": "src_finger_middle_0_L",
+      "reference_pose_local": [
+        0.0,
+        1.535646,
+        0.0,
+        1.0,
+        0.021583,
+        0.022455,
+        -0.005637,
+        0.999499
+      ]
+    },
+    {
+      "index": 18,
+      "name": "src_finger_middle_2_L",
+      "parent": 17,
+      "parent_name": "src_finger_middle_1_L",
+      "reference_pose_local": [
+        0.0,
+        1.005222,
+        0.0,
+        1.0,
+        0.003558,
+        0.003605,
+        0.000549,
+        0.999987
+      ]
+    },
+    {
+      "index": 19,
+      "name": "src_finger_ring_0_L",
+      "parent": 9,
+      "parent_name": "src_hand_L",
+      "reference_pose_local": [
+        -0.26578,
+        3.518625,
+        0.155895,
+        1.0,
+        -0.069148,
+        -0.097341,
+        -0.000753,
+        0.992846
+      ]
+    },
+    {
+      "index": 20,
+      "name": "src_finger_ring_1_L",
+      "parent": 19,
+      "parent_name": "src_finger_ring_0_L",
+      "reference_pose_local": [
+        0.0,
+        1.385464,
+        0.0,
+        1.0,
+        0.030219,
+        0.036243,
+        -0.031342,
+        0.998394
+      ]
+    },
+    {
+      "index": 21,
+      "name": "src_finger_ring_2_L",
+      "parent": 20,
+      "parent_name": "src_finger_ring_1_L",
+      "reference_pose_local": [
+        0.0,
+        0.947723,
+        0.0,
+        1.0,
+        0.017492,
+        0.01884,
+        -0.002065,
+        0.999667
+      ]
+    },
+    {
+      "index": 22,
+      "name": "src_finger_pinky_0_L",
+      "parent": 9,
+      "parent_name": "src_hand_L",
+      "reference_pose_local": [
+        -0.93735,
+        3.31662,
+        -0.120689,
+        1.0,
+        -0.069759,
+        -0.21769,
+        0.000174,
+        0.973522
+      ]
+    },
+    {
+      "index": 23,
+      "name": "src_finger_pinky_1_L",
+      "parent": 22,
+      "parent_name": "src_finger_pinky_0_L",
+      "reference_pose_local": [
+        0.0,
+        1.077457,
+        0.0,
+        1.0,
+        0.021787,
+        0.033657,
+        -0.03049,
+        0.998731
+      ]
+    },
+    {
+      "index": 24,
+      "name": "src_finger_pinky_2_L",
+      "parent": 23,
+      "parent_name": "src_finger_pinky_1_L",
+      "reference_pose_local": [
+        0.0,
+        0.759031,
+        0.0,
+        1.0,
+        0.024122,
+        0.032923,
+        -0.02266,
+        0.99891
+      ]
+    },
+    {
+      "index": 25,
+      "name": "src_wrist_flow_L_1",
+      "parent": 8,
+      "parent_name": "src_arm_lower_L",
+      "reference_pose_local": [
+        0.0,
+        3.730804,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 26,
+      "name": "src_wrist_flow_L_2",
+      "parent": 8,
+      "parent_name": "src_arm_lower_L",
+      "reference_pose_local": [
+        0.0,
+        7.461607,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 27,
+      "name": "src_wrist_flow_L_3",
+      "parent": 8,
+      "parent_name": "src_arm_lower_L",
+      "reference_pose_local": [
+        0.0,
+        11.19241,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 28,
+      "name": "src_acc_upperarm_twist_l",
+      "parent": 7,
+      "parent_name": "src_arm_upper_L",
+      "reference_pose_local": [
+        0.0,
+        10.903131,
+        0.0,
+        1.0,
+        -1e-06,
+        -0.0,
+        -0.009715,
+        0.999953
+      ]
+    },
+    {
+      "index": 29,
+      "name": "src_clavicle_R",
+      "parent": 3,
+      "parent_name": "src_spine_3",
+      "reference_pose_local": [
+        -2.385365,
+        7.722698,
+        -0.262756,
+        1.0,
+        0.427788,
+        -0.427789,
+        -0.563025,
+        -0.563025
+      ]
+    },
+    {
+      "index": 30,
+      "name": "src_arm_upper_R",
+      "parent": 29,
+      "parent_name": "src_clavicle_R",
+      "reference_pose_local": [
+        0.0,
+        2.2437,
+        0.0,
+        1.0,
+        -1e-06,
+        1e-06,
+        0.009715,
+        -0.999953
+      ]
+    },
+    {
+      "index": 31,
+      "name": "src_arm_lower_R",
+      "parent": 30,
+      "parent_name": "src_arm_upper_R",
+      "reference_pose_local": [
+        0.0,
+        10.903135,
+        0.0,
+        1.0,
+        0.000351,
+        -0.000336,
+        -0.031015,
+        -0.999519
+      ]
+    },
+    {
+      "index": 32,
+      "name": "src_hand_R",
+      "parent": 31,
+      "parent_name": "src_arm_lower_R",
+      "reference_pose_local": [
+        0.0,
+        11.192414,
+        0.0,
+        1.0,
+        -0.000347,
+        0.000339,
+        0.021304,
+        -0.999773
+      ]
+    },
+    {
+      "index": 33,
+      "name": "src_finger_thumb_0_R",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        -0.966306,
+        1.061129,
+        -0.453144,
+        1.0,
+        -0.350936,
+        0.923808,
+        -0.11096,
+        -0.105409
+      ]
+    },
+    {
+      "index": 34,
+      "name": "src_finger_thumb_1_R",
+      "parent": 33,
+      "parent_name": "src_finger_thumb_0_R",
+      "reference_pose_local": [
+        0.0,
+        1.33934,
+        0.0,
+        1.0,
+        0.043905,
+        0.037163,
+        -0.142704,
+        -0.988093
+      ]
+    },
+    {
+      "index": 35,
+      "name": "src_finger_thumb_2_R",
+      "parent": 34,
+      "parent_name": "src_finger_thumb_1_R",
+      "reference_pose_local": [
+        0.0,
+        1.073143,
+        0.0,
+        1.0,
+        0.012896,
+        -0.000961,
+        0.002771,
+        -0.999913
+      ]
+    },
+    {
+      "index": 36,
+      "name": "src_finger_index_0_R",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        -1.11002,
+        3.65461,
+        0.108124,
+        1.0,
+        0.047731,
+        0.0337,
+        0.013277,
+        -0.998203
+      ]
+    },
+    {
+      "index": 37,
+      "name": "src_finger_index_1_R",
+      "parent": 36,
+      "parent_name": "src_finger_index_0_R",
+      "reference_pose_local": [
+        0.0,
+        1.339127,
+        0.0,
+        1.0,
+        -0.012623,
+        0.012534,
+        0.004795,
+        -0.99983
+      ]
+    },
+    {
+      "index": 38,
+      "name": "src_finger_index_2_R",
+      "parent": 37,
+      "parent_name": "src_finger_index_1_R",
+      "reference_pose_local": [
+        0.0,
+        0.889093,
+        0.0,
+        1.0,
+        -0.024804,
+        0.0236,
+        -0.002198,
+        -0.999411
+      ]
+    },
+    {
+      "index": 39,
+      "name": "src_finger_middle_0_R",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        -0.387603,
+        3.642042,
+        0.288574,
+        1.0,
+        0.054032,
+        -0.054032,
+        -0.005898,
+        -0.997059
+      ]
+    },
+    {
+      "index": 40,
+      "name": "src_finger_middle_1_R",
+      "parent": 39,
+      "parent_name": "src_finger_middle_0_R",
+      "reference_pose_local": [
+        0.0,
+        1.535646,
+        0.0,
+        1.0,
+        -0.021583,
+        0.022455,
+        -0.005637,
+        -0.999499
+      ]
+    },
+    {
+      "index": 41,
+      "name": "src_finger_middle_2_R",
+      "parent": 40,
+      "parent_name": "src_finger_middle_1_R",
+      "reference_pose_local": [
+        0.0,
+        1.005215,
+        0.0,
+        1.0,
+        -0.003558,
+        0.003605,
+        0.000549,
+        -0.999987
+      ]
+    },
+    {
+      "index": 42,
+      "name": "src_finger_ring_0_R",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        0.26578,
+        3.518625,
+        0.155891,
+        1.0,
+        0.069148,
+        -0.097341,
+        -0.000753,
+        -0.992846
+      ]
+    },
+    {
+      "index": 43,
+      "name": "src_finger_ring_1_R",
+      "parent": 42,
+      "parent_name": "src_finger_ring_0_R",
+      "reference_pose_local": [
+        0.0,
+        1.385471,
+        0.0,
+        1.0,
+        -0.030219,
+        0.036243,
+        -0.031342,
+        -0.998394
+      ]
+    },
+    {
+      "index": 44,
+      "name": "src_finger_ring_2_R",
+      "parent": 43,
+      "parent_name": "src_finger_ring_1_R",
+      "reference_pose_local": [
+        0.0,
+        0.94772,
+        0.0,
+        1.0,
+        -0.017492,
+        0.01884,
+        -0.002065,
+        -0.999667
+      ]
+    },
+    {
+      "index": 45,
+      "name": "src_finger_pinky_0_R",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        0.93735,
+        3.316624,
+        -0.120689,
+        1.0,
+        0.069759,
+        -0.21769,
+        0.000174,
+        -0.973522
+      ]
+    },
+    {
+      "index": 46,
+      "name": "src_finger_pinky_1_R",
+      "parent": 45,
+      "parent_name": "src_finger_pinky_0_R",
+      "reference_pose_local": [
+        0.0,
+        1.077471,
+        0.0,
+        1.0,
+        -0.021787,
+        0.033657,
+        -0.03049,
+        -0.998731
+      ]
+    },
+    {
+      "index": 47,
+      "name": "src_finger_pinky_2_R",
+      "parent": 46,
+      "parent_name": "src_finger_pinky_1_R",
+      "reference_pose_local": [
+        0.0,
+        0.759029,
+        0.0,
+        1.0,
+        -0.024122,
+        0.032923,
+        -0.02266,
+        -0.99891
+      ]
+    },
+    {
+      "index": 48,
+      "name": "src_weapon_socket",
+      "parent": 32,
+      "parent_name": "src_hand_R",
+      "reference_pose_local": [
+        -1.891117,
+        6.683514,
+        -1.343891,
+        1.0,
+        0.540153,
+        0.217425,
+        -0.562419,
+        -0.587066
+      ]
+    },
+    {
+      "index": 49,
+      "name": "src_wrist_flow_R_1",
+      "parent": 31,
+      "parent_name": "src_arm_lower_R",
+      "reference_pose_local": [
+        0.0,
+        3.730803,
+        0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "index": 50,
+      "name": "src_wrist_flow_R_2",
+      "parent": 31,
+      "parent_name": "src_arm_lower_R",
+      "reference_pose_local": [
+        0.0,
+        7.461606,
+        0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "index": 51,
+      "name": "src_wrist_flow_R_3",
+      "parent": 31,
+      "parent_name": "src_arm_lower_R",
+      "reference_pose_local": [
+        0.0,
+        11.192414,
+        0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "index": 52,
+      "name": "src_acc_upperarm_twist_r",
+      "parent": 30,
+      "parent_name": "src_arm_upper_R",
+      "reference_pose_local": [
+        0.0,
+        10.903135,
+        0.0,
+        1.0,
+        1e-06,
+        -0.0,
+        -0.009715,
+        -0.999953
+      ]
+    },
+    {
+      "index": 53,
+      "name": "src_leg_upper_L",
+      "parent": 1,
+      "parent_name": "src_pelvis",
+      "reference_pose_local": [
+        3.369574,
+        -4.305397,
+        -0.703011,
+        1.0,
+        -0.999987,
+        0.0,
+        -0.0,
+        0.005155
+      ]
+    },
+    {
+      "index": 54,
+      "name": "src_leg_lower_L",
+      "parent": 53,
+      "parent_name": "src_leg_upper_L",
+      "reference_pose_local": [
+        0.0,
+        17.304718,
+        0.0,
+        1.0,
+        -0.028082,
+        1e-06,
+        -1e-06,
+        -0.999606
+      ]
+    },
+    {
+      "index": 55,
+      "name": "src_ankle_L",
+      "parent": 54,
+      "parent_name": "src_leg_lower_L",
+      "reference_pose_local": [
+        0.0,
+        20.508436,
+        0.0,
+        1.0,
+        0.533496,
+        -1e-06,
+        0.0,
+        -0.845803
+      ]
+    },
+    {
+      "index": 56,
+      "name": "src_ball_L",
+      "parent": 55,
+      "parent_name": "src_ankle_L",
+      "reference_pose_local": [
+        0.0,
+        5.714185,
+        0.0,
+        1.0,
+        0.235562,
+        3e-06,
+        -1e-06,
+        -0.971859
+      ]
+    },
+    {
+      "index": 57,
+      "name": "src_leg_upper_R",
+      "parent": 1,
+      "parent_name": "src_pelvis",
+      "reference_pose_local": [
+        -3.369574,
+        -4.305397,
+        -0.703007,
+        1.0,
+        -0.999987,
+        0.0,
+        0.0,
+        0.005155
+      ]
+    },
+    {
+      "index": 58,
+      "name": "src_leg_lower_R",
+      "parent": 57,
+      "parent_name": "src_leg_upper_R",
+      "reference_pose_local": [
+        0.0,
+        17.304718,
+        0.0,
+        1.0,
+        -0.028082,
+        -1e-06,
+        0.0,
+        -0.999606
+      ]
+    },
+    {
+      "index": 59,
+      "name": "src_ankle_R",
+      "parent": 58,
+      "parent_name": "src_leg_lower_R",
+      "reference_pose_local": [
+        0.0,
+        20.508438,
+        0.0,
+        1.0,
+        0.533496,
+        1e-06,
+        -0.0,
+        -0.845803
+      ]
+    },
+    {
+      "index": 60,
+      "name": "src_ball_R",
+      "parent": 59,
+      "parent_name": "src_ankle_R",
+      "reference_pose_local": [
+        0.0,
+        5.714187,
+        0.0,
+        1.0,
+        0.235562,
+        -3e-06,
+        1e-06,
+        -0.971859
+      ]
+    }
+  ]
+}
