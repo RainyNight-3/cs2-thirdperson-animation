@@ -26,7 +26,7 @@
 | 示例 | 角色骨架 | 动作索引 | 下载 |
 | --- | --- | --- | --- |
 | [对局 AimCS](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/aimcs) | [79 骨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/skeleton.json) | [65 个武器与装备分支](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/weapons.json) | [对局 ZIP · 915 个片段](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/aimcs/animations.zip) |
-| [菜单与结算](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/menu) | [61 骨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/skeleton.json) | [片段、帧数、时长与副轨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/clips.json) | [菜单 ZIP · 523 个片段](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/menu/menu-animations.zip) |
+| [菜单与结算](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/menu) | [61 骨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/skeleton.json) | [片段、帧数、时长与副轨](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/menu/clips.json) | [菜单 ZIP · 344 个片段](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/menu/menu-animations.zip) |
 
 ## 给模型使用
 
