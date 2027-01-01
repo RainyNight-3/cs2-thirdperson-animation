@@ -1406,6 +1406,78 @@
       ]
     },
     {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_idle.vnmclip_c",
+      "category": "main_menu",
+      "frames": 599,
+      "seconds": 19.9333,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_lookaround02.vnmclip_c",
+      "category": "main_menu",
+      "frames": 182,
+      "seconds": 6.0332,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_lookaround03.vnmclip_c",
+      "category": "main_menu",
+      "frames": 170,
+      "seconds": 5.6332,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_lookataround.vnmclip_c",
+      "category": "main_menu",
+      "frames": 208,
+      "seconds": 6.8999,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_lookatgun.vnmclip_c",
+      "category": "main_menu",
+      "frames": 287,
+      "seconds": 9.5332,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_spray.vnmclip_c",
+      "category": "main_menu",
+      "frames": 177,
+      "seconds": 5.8666,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_walkup.vnmclip_c",
+      "category": "main_menu",
+      "frames": 162,
+      "seconds": 5.3666,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
+      "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_mp9_weightshift.vnmclip_c",
+      "category": "main_menu",
+      "frames": 180,
+      "seconds": 5.9667,
+      "secondary": [
+        "animation/skeletons/weapons/mp9.vnmskel_c"
+      ]
+    },
+    {
       "path": "animation/manuka_a15/ui_anims/main_menu/t/t_main_menu_negev_hoist.vnmclip_c",
       "category": "main_menu",
       "frames": 180,

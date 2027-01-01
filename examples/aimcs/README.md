@@ -1,6 +1,6 @@
 # AimCS 对局动画示例
 
-[下载 animations.zip · 17.04 MiB](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/aimcs/animations.zip) · [角色骨架](skeleton.json) · [武器与动作索引](weapons.json) · [基础游戏依赖](stock.json)
+[下载 animations.zip · 17.56 MiB](https://raw.githubusercontent.com/RainyNight-3/cs2-thirdperson-animation/main/examples/aimcs/animations.zip) · [角色骨架](skeleton.json) · [武器与动作索引](weapons.json) · [基础游戏依赖](stock.json)
 
 这套示例展示一个自定义角色如何用独立武器骨链、站蹲动作和实时 AimCS 处理不同俯仰角。动作基于游戏参考重定向，并针对角色比例调整了握点、手指、肘部和动作衔接。包内是 Source 2 编译资源，适合对照骨架、查看运行图引用和复核体积。
 
@@ -19,7 +19,7 @@
 | `.vnmgraph_c` | 67 | 对局主图、65 个分支图和移动图 |
 | `.vnmclip_c` | 915 | 对局动作片段，部分片段带武器或道具副轨 |
 
-解压后共 984 个文件，19,839,056 字节，约 18.92 MiB。[stock.json](stock.json) 只列出需要从基础游戏读取的 64 份武器骨架和 25 份粒子资源。菜单使用独立骨架，因此未收录。包内也没有角色网格、贴图、可编辑源工程或游戏安装器。
+解压后共 984 个文件，20,440,649 字节，约 19.49 MiB。[stock.json](stock.json) 只列出需要从基础游戏读取的 64 份武器骨架和 25 份粒子资源。菜单使用独立骨架，因此未收录。包内也没有角色网格、贴图、可编辑源工程或游戏安装器。
 
 ## 复核下载和依赖
 
@@ -30,8 +30,12 @@ python -m zipfile -e examples/aimcs/animations.zip work/aimcs
 python cs2-thirdperson-animation/scripts/animation_size.py --root animation/arsenal/world.vnmgraph_c --layer work/aimcs --external examples/aimcs/stock.json
 ```
 
-预期 `combined.files` 为 984，`combined.bytes` 为 19839056，`external` 为 89。可加 `--details` 查看逐文件摘要。统计方法见[动画体积与动作数据核验](../../cs2-thirdperson-animation/references/animation-size.md)。
+预期 `combined.files` 为 984，`combined.bytes` 为 20440649，`external` 为 89。可加 `--details` 查看逐文件摘要。统计方法见[动画体积与动作数据核验](../../cs2-thirdperson-animation/references/animation-size.md)。
 
-ZIP 的 SHA-256 为 `73166c18fbc39dfe5ee3c2adc2bf2a606ff5679eaa9e425ca0c8a25f7e54b311`。
+ZIP 的 SHA-256 为 `eee544b4b86e56400838bf461e6cdb691e883bab0b013da374de9b6ff601022e`。
 
-发布前已将解压后的资源与分层预览逐项比对。离线回放覆盖全部 65 个分支的蹲姿极限下瞄持握和站姿平视切入，另抽查长枪下瞄换弹、双手切刀等，共 188 组输入。打包前后的姿势矩阵一致。这项检查只验证打包一致性，未覆盖所有实机状态。
+## 观察肩背联动
+
+可以从 MP9 的连射、停火和 AWP 的换弹开始。开火和停火的肩部响应写在原有的 112 个片段中。22 把武器的 60 个换弹片段补入了躯干和锁骨转动。检查时以骨盆为基准比较上半身，再以武器为基准检查双腕。俯仰角仍由 AimCS 实时处理。
+
+换弹已离线检查 318 组输入，涵盖站蹲、极限俯仰、转向、跑动、直梯和逐发装填。解压后按主图重新核对了引用及每个文件的摘要。实际游戏中的混合效果仍需结合目标角色确认。
