@@ -1,0 +1,1036 @@
+{
+  "root": "animation/arsenal/world.vnmgraph_c",
+  "branches": [
+    {
+      "id": "ak",
+      "name": "AK-47",
+      "group": "步枪",
+      "weapon_type": "weapon_ak47",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/ak.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "aug",
+      "name": "AUG",
+      "group": "步枪",
+      "weapon_type": "weapon_aug",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/aug.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "awp",
+      "name": "AWP",
+      "group": "狙击枪",
+      "weapon_type": "weapon_awp",
+      "weapon_category": "weapon_category_sniper",
+      "graph": "animation/arsenal/state/awp.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "bayonet",
+      "name": "刺刀",
+      "group": "刀具",
+      "weapon_type": "weapon_bayonet",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/bayonet.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "bizon",
+      "name": "PP-Bizon",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_bizon",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/bizon.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "bowie",
+      "name": "鲍伊猎刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_survival_bowie",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/bowie.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "butterfly",
+      "name": "蝴蝶刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_butterfly",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/butterfly.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "C4",
+      "group": "装备",
+      "weapon_type": "weapon_c4",
+      "weapon_category": "weapon_category_equipment",
+      "graph": "animation/arsenal/state/c4.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "planting"
+      ]
+    },
+    {
+      "id": "canis",
+      "name": "求生匕首",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_canis",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/canis.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "cord",
+      "name": "系绳匕首",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_cord",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/cord.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "css",
+      "name": "海豹短刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_css",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/css.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "cz75a",
+      "name": "CZ75-Auto",
+      "group": "手枪",
+      "weapon_type": "weapon_cz75a",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/cz75a.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "reload",
+        "reload_empty",
+        "reload2",
+        "reload2_empty",
+        "shoot",
+        "shoot_empty",
+        "release",
+        "release_empty"
+      ]
+    },
+    {
+      "id": "deagle",
+      "name": "沙漠之鹰",
+      "group": "手枪",
+      "weapon_type": "weapon_deagle",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/deagle.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot"
+      ]
+    },
+    {
+      "id": "decoy",
+      "name": "诱饵手雷",
+      "group": "投掷物",
+      "weapon_type": "weapon_decoy",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/decoy.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "default_ct",
+      "name": "默认刀 CT",
+      "group": "刀具",
+      "weapon_type": "weapon_knife",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/default_ct.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "default_t",
+      "name": "默认刀 T",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_t",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/default_t.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "双持贝瑞塔",
+      "group": "手枪",
+      "weapon_type": "weapon_elite",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/elite.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot_left1",
+        "shoot_leftlast",
+        "shoot_right1",
+        "shoot_rightlast"
+      ]
+    },
+    {
+      "id": "falchion",
+      "name": "弯刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_falchion",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/falchion.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "famas",
+      "name": "FAMAS",
+      "group": "步枪",
+      "weapon_type": "weapon_famas",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/famas.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "fiveseven",
+      "name": "Five-SeveN",
+      "group": "手枪",
+      "weapon_type": "weapon_fiveseven",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/fiveseven.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot"
+      ]
+    },
+    {
+      "id": "flash",
+      "name": "闪光弹",
+      "group": "投掷物",
+      "weapon_type": "weapon_flashbang",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/flash.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "flip",
+      "name": "折叠刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_flip",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/flip.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "g3sg1",
+      "name": "G3SG1",
+      "group": "狙击枪",
+      "weapon_type": "weapon_g3sg1",
+      "weapon_category": "weapon_category_sniper",
+      "graph": "animation/arsenal/state/g3sg1.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "galilar",
+      "name": "Galil AR",
+      "group": "步枪",
+      "weapon_type": "weapon_galilar",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/galilar.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "glock",
+      "name": "Glock-18",
+      "group": "手枪",
+      "weapon_type": "weapon_glock",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/glock.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot"
+      ]
+    },
+    {
+      "id": "gut",
+      "name": "穿肠刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_gut",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/gut.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "he",
+      "name": "高爆手雷",
+      "group": "投掷物",
+      "weapon_type": "weapon_hegrenade",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/he.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "healthshot",
+      "name": "治疗针",
+      "group": "装备",
+      "weapon_type": "weapon_healthshot",
+      "weapon_category": "weapon_category_equipment",
+      "graph": "animation/arsenal/state/healthshot.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "shoot"
+      ]
+    },
+    {
+      "id": "hkp2000",
+      "name": "P2000",
+      "group": "手枪",
+      "weapon_type": "weapon_hkp2000",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/hkp2000.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot"
+      ]
+    },
+    {
+      "id": "incendiary",
+      "name": "燃烧弹",
+      "group": "投掷物",
+      "weapon_type": "weapon_incgrenade",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/incendiary.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "karambit",
+      "name": "爪子刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_karambit",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/karambit.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "kukri",
+      "name": "廓尔喀刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_kukri",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/kukri.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "m249",
+      "name": "M249",
+      "group": "机枪",
+      "weapon_type": "weapon_m249",
+      "weapon_category": "weapon_category_machinegun",
+      "graph": "animation/arsenal/state/m249.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "m4a1s",
+      "name": "M4A1-S",
+      "group": "步枪",
+      "weapon_type": "weapon_m4a1_silencer",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/m4a1s.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release",
+        "silencer_attach",
+        "silencer_detach"
+      ]
+    },
+    {
+      "id": "m4a4",
+      "name": "M4A4",
+      "group": "步枪",
+      "weapon_type": "weapon_m4a1",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/m4a4.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "m9",
+      "name": "M9 刺刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_m9_bayonet",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/m9.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "mac10",
+      "name": "MAC-10",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_mac10",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/mac10.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "mag7",
+      "name": "MAG-7",
+      "group": "霰弹枪",
+      "weapon_type": "weapon_mag7",
+      "weapon_category": "weapon_category_shotgun",
+      "graph": "animation/arsenal/state/mag7.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "molotov",
+      "name": "燃烧瓶",
+      "group": "投掷物",
+      "weapon_type": "weapon_molotov",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/molotov.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "mp5sd",
+      "name": "MP5-SD",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_mp5sd",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/mp5sd.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "mp7",
+      "name": "MP7",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_mp7",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/mp7.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "mp9",
+      "name": "MP9",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_mp9",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/mp9.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "navajo",
+      "name": "折刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_gypsy_jackknife",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/navajo.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "negev",
+      "name": "Negev",
+      "group": "机枪",
+      "weapon_type": "weapon_negev",
+      "weapon_category": "weapon_category_machinegun",
+      "graph": "animation/arsenal/state/negev.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "group": "霰弹枪",
+      "weapon_type": "weapon_nova",
+      "weapon_category": "weapon_category_shotgun",
+      "graph": "animation/arsenal/state/nova.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "outdoor",
+      "name": "流浪者匕首",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_outdoor",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/outdoor.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "p250",
+      "name": "P250",
+      "group": "手枪",
+      "weapon_type": "weapon_p250",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/p250.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot"
+      ]
+    },
+    {
+      "id": "p90",
+      "name": "P90",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_p90",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/p90.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "push",
+      "name": "暗影双匕",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_push",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/push.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "light_hit1",
+        "light_hit2",
+        "light_miss1",
+        "light_miss2",
+        "light_backstab",
+        "heavy_hit1",
+        "heavy_miss1",
+        "heavy_backstab"
+      ]
+    },
+    {
+      "id": "revolver",
+      "name": "R8 左轮手枪",
+      "group": "手枪",
+      "weapon_type": "weapon_revolver",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/revolver.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "reload",
+        "shoot",
+        "shoot_alt"
+      ]
+    },
+    {
+      "id": "sawedoff",
+      "name": "Sawed-Off",
+      "group": "霰弹枪",
+      "weapon_type": "weapon_sawedoff",
+      "weapon_category": "weapon_category_shotgun",
+      "graph": "animation/arsenal/state/sawedoff.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "scar",
+      "name": "SCAR-20",
+      "group": "狙击枪",
+      "weapon_type": "weapon_scar20",
+      "weapon_category": "weapon_category_sniper",
+      "graph": "animation/arsenal/state/scar.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "sg556",
+      "name": "SG 553",
+      "group": "步枪",
+      "weapon_type": "weapon_sg556",
+      "weapon_category": "weapon_category_rifle",
+      "graph": "animation/arsenal/state/sg556.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "skeleton",
+      "name": "骷髅匕首",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_skeleton",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/skeleton.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "烟雾弹",
+      "group": "投掷物",
+      "weapon_type": "weapon_smokegrenade",
+      "weapon_category": "weapon_category_grenade",
+      "graph": "animation/arsenal/state/smoke.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "pullpin",
+        "throw_overhand",
+        "throw_underhand"
+      ]
+    },
+    {
+      "id": "ssg08",
+      "name": "SSG 08",
+      "group": "狙击枪",
+      "weapon_type": "weapon_ssg08",
+      "weapon_category": "weapon_category_sniper",
+      "graph": "animation/arsenal/state/ssg08.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "stiletto",
+      "name": "短剑",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_stiletto",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/stiletto.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "tactical",
+      "name": "猎杀者匕首",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_tactical",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/tactical.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "talon",
+      "name": "锯齿爪刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_widowmaker",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/talon.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "taser",
+      "name": "宙斯 x27",
+      "group": "手枪",
+      "weapon_type": "weapon_taser",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/taser.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "shoot"
+      ]
+    },
+    {
+      "id": "tec9",
+      "name": "Tec-9",
+      "group": "手枪",
+      "weapon_type": "weapon_tec9",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/tec9.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot"
+      ]
+    },
+    {
+      "id": "ump45",
+      "name": "UMP-45",
+      "group": "冲锋枪",
+      "weapon_type": "weapon_ump45",
+      "weapon_category": "weapon_category_smg",
+      "graph": "animation/arsenal/state/ump45.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    },
+    {
+      "id": "ursus",
+      "name": "熊刀",
+      "group": "刀具",
+      "weapon_type": "weapon_knife_ursus",
+      "weapon_category": "weapon_category_knife",
+      "graph": "animation/arsenal/state/ursus.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "draw2",
+        "frontswing",
+        "frontswing_b",
+        "frontstab",
+        "backstab",
+        "backstab_overhead"
+      ]
+    },
+    {
+      "id": "usp",
+      "name": "USP-S",
+      "group": "手枪",
+      "weapon_type": "weapon_usp_silencer",
+      "weapon_category": "weapon_category_pistol",
+      "graph": "animation/arsenal/state/usp.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "reload_empty",
+        "shoot",
+        "silencer_attach",
+        "silencer_detach"
+      ]
+    },
+    {
+      "id": "xm1014",
+      "name": "XM1014",
+      "group": "霰弹枪",
+      "weapon_type": "weapon_xm1014",
+      "weapon_category": "weapon_category_shotgun",
+      "graph": "animation/arsenal/state/xm1014.vnmgraph_c",
+      "actions": [
+        "idle",
+        "draw",
+        "reload",
+        "shoot",
+        "release"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 interface:
   display_name: "CS2 第三人称动画适配"
-  short_description: "从角色骨架映射到逐枪微调，对照手指、活动件与站蹲瞄准过渡"
+  short_description: "适配实时 AimCS 和武器骨链，复查极限俯仰、双手交接与动画体积"
   default_prompt: "使用 $cs2-thirdperson-animation 检查目标角色和武器，按对应动作映射并微调，给我看骨架对照和手部近景，先不编译。"
 policy:
   allow_implicit_invocation: true

@@ -2,17 +2,25 @@
 
 把 CS2 第三人称武器动作适配到不同体型、手型和骨架的自定义角色。工作流覆盖初始映射、逐枪微调、骨骼与蒙皮对照、动作衔接和实机复查。
 
-所有武器共用一份中文 Skill。仓库还提供武器记录模板和一个可选的 Python 检查工具。角色、游戏资源、动画编辑器与编译工具需要自行准备。请使用你有权使用的素材。
+所有武器共用一份中文 Skill。仓库还提供武器记录模板，以及生成复查清单和统计动画体积的 Python 工具。角色、游戏资源、动画编辑器与编译工具需要自行准备。请使用你有权使用的素材。
 
 ## 从哪里开始
 
 | 需求 | 入口 |
 | --- | --- |
+| 查看角色骨架、武器分支和已编译的对局动画 | [AimCS 示例与下载](https://github.com/RainyNight-3/cs2-thirdperson-animation/tree/main/examples/aimcs) |
 | 新角色、换骨架、其他武器或装备 | [第三人称动画主流程](cs2-thirdperson-animation/SKILL.md) |
+| 实时 AimCS、独立武器骨链、极限下瞄时肘腕异常 | [实时求解与轨迹](cs2-thirdperson-animation/references/aimcs.md) |
+| 双手切刀、翻转、抛接和道具跟随 | [刀具与道具](cs2-thirdperson-animation/references/equipment.md) |
+| 对局与菜单分别占多少、是否增加烘焙 | [动画体积与动作数据核验](cs2-thirdperson-animation/references/animation-size.md) |
 | AK-47 的食指回扣、弧形弹匣、拉机柄 | [AK-47 专项](cs2-thirdperson-animation/references/ak47.md) |
 | M4A1-S 握持、拍击、拆装消音器，或与 M4A4 对照 | [M4 系列专项](cs2-thirdperson-animation/references/m4-family.md) |
 | 沙鹰拔枪、双手包握和停火衔接 | [手枪与双持 · 沙漠之鹰](cs2-thirdperson-animation/references/pistol-family.md#沙漠之鹰沙鹰) |
-| 狙击枪、其他长枪、刀具或投掷物 | [长枪分类](cs2-thirdperson-animation/references/long-guns.md) · [刀具与道具](cs2-thirdperson-animation/references/equipment.md) |
+| 狙击枪、其他步枪、冲锋枪、霰弹枪和机枪 | [长枪分类](cs2-thirdperson-animation/references/long-guns.md) |
+
+## 查看示例
+
+想先看骨架结构，可以直接打开 [79 骨的层级与参考姿势](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/skeleton.json)，再按[武器动作索引](https://github.com/RainyNight-3/cs2-thirdperson-animation/blob/main/examples/aimcs/weapons.json)查找对应分支。示例包收录站蹲共用的对局主图、武器分支、动作片段和配套骨架。示例独立于 Skill，使用工作流无需安装示例。
 
 ## 给模型使用
 

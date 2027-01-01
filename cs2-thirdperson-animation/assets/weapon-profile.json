@@ -59,6 +59,10 @@
     "enable_conditions": [],
     "release_events": [],
     "stance_branches": {},
+    "secondary_track_by_branch": {},
+    "contact_targets_by_phase": {},
+    "aim_solver_inputs": {},
+    "reach_limits": {},
     "clock_sources": {},
     "aim_policy_by_action": {},
     "contact_phases": [],
@@ -72,12 +76,18 @@
     "reference_kind": null,
     "scope_limits": [],
     "actual_changes": [],
+    "pose_comparison": [],
+    "mesh_checks": [],
     "untested_branches": [],
     "remaining_issues": [],
     "user_feedback": []
   },
   "delivery": {
     "source_manifest": null,
+    "resource_roots": {},
+    "layers_high_to_low": [],
+    "motion_payload_comparison": null,
+    "size_report": null,
     "deployment_record": null,
     "restore_plan": null
   }
